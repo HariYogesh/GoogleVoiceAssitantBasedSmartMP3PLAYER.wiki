@@ -1,0 +1,1 @@
+Welcome to the GoogleVoiceAssitantBasedSmartMP3PLAYER this project enable user to play ,previous ,next songs on there mp3 player or increse or dec the vlouse just by giving there voice input in google assistant
